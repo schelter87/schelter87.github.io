@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
 
+# Übersicht (Startseite und Projektseiten)
 Sitemap: https://schelter87.github.io/sitemap.xml
+# Sitemaps der einzelnen Projekte – Google liest die robots.txt nur hier im Hauptverzeichnis
+Sitemap: https://schelter87.github.io/Zeitrechner/sitemap.xml
+Sitemap: https://schelter87.github.io/Epochalypse/sitemap.xml
+Sitemap: https://schelter87.github.io/repo2social/sitemap.xml
+Sitemap: https://schelter87.github.io/Dokumentensuche/sitemap.xml

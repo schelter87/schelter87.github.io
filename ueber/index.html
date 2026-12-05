@@ -61,7 +61,9 @@ nav.side{padding:40px 28px;border-right:1px solid var(--line);display:flex;flex-
 .toc a::before{content:"> ";color:var(--dim);font-family:VT323,monospace}
 .toc a:hover::before{color:var(--green)}
 .toc li[hidden]{display:none}
-.back{font-size:14px;color:var(--dim)}
+.back{font-size:14px;color:var(--dim);margin:0}
+.back.top{font-size:15px;margin:-8px 0 -6px}
+.back a{display:inline-block;padding:6px 0}
 </style>
 
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -78,6 +80,8 @@ nav.side{padding:40px 28px;border-right:1px solid var(--line);display:flex;flex-
       </div>
     </div>
 
+    <p class="back top"><a href="../" class="backlink">← Zur Startseite</a></p>
+
     <div class="search" role="search">
       <label for="q" id="q-label">Suchen</label>
       <div class="prompt">
@@ -93,7 +97,7 @@ nav.side{padding:40px 28px;border-right:1px solid var(--line);display:flex;flex-
       <ul id="toc"></ul>
     </div>
 
-    <p class="back"><a href="../" id="back">← Zur Startseite</a></p>
+    <p class="back"><a href="../" class="backlink">← Zur Startseite</a></p>
   </nav>
 
 <style>
@@ -1034,7 +1038,7 @@ function setLang(l,push){
   q.placeholder=t.ph;clr.setAttribute('aria-label',t.clear);
   document.getElementById('toc-h').textContent=t.toc;
   document.getElementById('lang-h').textContent=t.sp;
-  document.getElementById('back').textContent=t.back;
+  document.querySelectorAll('.backlink').forEach(a=>a.textContent=t.back);
   buildToc();run();
   try{localStorage.setItem('ueber-lang',l)}catch(e){}
   if(push&&location.hash!=='#'+l)history.replaceState(null,'','#'+l);

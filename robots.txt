@@ -8,3 +8,4 @@ Sitemap: https://schelter87.github.io/Zeitrechner/sitemap.xml
 Sitemap: https://schelter87.github.io/Epochalypse/sitemap.xml
 Sitemap: https://schelter87.github.io/repo2social/sitemap.xml
 Sitemap: https://schelter87.github.io/Dokumentensuche/sitemap.xml
+Sitemap: https://schelter87.github.io/Textsuche/sitemap.xml

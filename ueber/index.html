@@ -179,7 +179,7 @@ mark.cur{outline:2px solid #fff}
 <ul>
 <li><strong>Epochalypse:</strong> Countdown zum Jahr-2038-Problem mit Weltuhr (rund 32.000 Orte), Ortssuche, sechs Epochalypse-Farbschemas, dem Anzeige-Stil „Videotext“ und dem Schnellschalter „Hell / Dunkel“ (Version 8)</li>
 <li><strong>Zeitrechner:</strong> Umrechner für Zeiteinheiten, Arbeitszeit und Sozialversicherungstage mit Taschenrechner, Kalender und Protokoll-Export; Webseite (Web v28) und Windows-Programm (1.5.0)</li>
-<li><strong>Dokumentensuche:</strong> Volltext-Suche für Dateien und Ordner, im Browser und als Programm für Windows und Linux (Web v8, Programme 1.3.0)</li>
+<li><strong>Dokumentensuche:</strong> Volltext-Suche für Dateien und Ordner, im Browser und als Programm für Windows und Linux (Web v9, Programme 1.4.0)</li>
 <li><strong>Textsuche:</strong> lokales Werkzeug zum Lesen und Durchsuchen von .txt-Dateien mit mehreren farbigen Suchbegriffen gleichzeitig (Version 1.0)</li>
 <li><strong>repo2social:</strong> Werkzeug, um Projekte für viele Plattformen gleichzeitig aufzubereiten (Version 0.5.0)</li>
 <li><strong>Startseite</strong> mit allen Projekten</li>
@@ -202,7 +202,7 @@ mark.cur{outline:2px solid #fff}
 <tr><td>Startseite</td><td><a href="https://schelter87.github.io/">schelter87.github.io/</a></td><td>fertig</td></tr>
 <tr><td>Epochalypse</td><td><a href="https://schelter87.github.io/Epochalypse/">schelter87.github.io/Epochalypse/</a></td><td>Version 8</td></tr>
 <tr><td>Zeitrechner</td><td><a href="https://schelter87.github.io/Zeitrechner/">schelter87.github.io/Zeitrechner/</a></td><td>Web v28, Programm 1.5.0</td></tr>
-<tr><td>Dokumentensuche</td><td><a href="https://schelter87.github.io/Dokumentensuche/">schelter87.github.io/Dokumentensuche/</a></td><td>Web v8, Programme 1.3.0</td></tr>
+<tr><td>Dokumentensuche</td><td><a href="https://schelter87.github.io/Dokumentensuche/">schelter87.github.io/Dokumentensuche/</a></td><td>Web v9, Programme 1.4.0</td></tr>
 <tr><td>Textsuche</td><td><a href="https://schelter87.github.io/Textsuche/">schelter87.github.io/Textsuche/</a></td><td>Version 1.0</td></tr>
 <tr><td>repo2social</td><td><a href="https://schelter87.github.io/repo2social/">schelter87.github.io/repo2social/</a></td><td>0.5.0</td></tr>
 </tbody></table></div>
@@ -218,7 +218,7 @@ mark.cur{outline:2px solid #fff}
 <dt>03.12.</dt><dd>Zeitrechner Web v17 bis v23: Seite „Über“, Feedback-Knopf, Windows-Programm 1.4.0, Projekt-Geburtstage im Kalender. Sitemaps für die Projekte.</dd>
 <dt>04.12.</dt><dd>Startseite ohne Google Fonts, mit robots.txt und Sitemap. Dokumentensuche Web v8 und Programme 1.3.0. repo2social fertig.</dd>
 <dt>05.12.</dt><dd>Zeitrechner Web v24 bis v28: Anzeige-Einstellungen, Kalender-Seite, Druck auf eine A4-Seite; Windows-Programm 1.5.0 veröffentlicht. Epochalypse Version 5: Anzeige-Einstellungen mit sechs Farbschemas für Epochalypse. Epochalypse Version 6: neuer Anzeige-Stil „Videotext“ (Commit 3c61604). Epochalypse Version 7: klare Markierungen im Videotext-Stil (Commit ba0803d). Startseite: Epochalypse steht jetzt an erster Stelle; Projektbericht als Seite /ueber/.</dd>
-<dt>06.12.</dt><dd>Epochalypse Version 8: Schnellschalter „Hell / Dunkel“ und kontrastreichere Rahmen der Umschalter (Commit ae5a40a). Neues Projekt Textsuche, auf Startseite und Über-Seite verlinkt.</dd>
+<dt>06.12.</dt><dd>Epochalypse Version 8: Schnellschalter „Hell / Dunkel“ und kontrastreichere Rahmen der Umschalter (Commit ae5a40a). Neues Projekt Textsuche, auf Startseite und Über-Seite verlinkt; Textsuche Version 1.0 mit Über-Seite. Dokumentensuche Web v9 und Programme 1.4.0: nur Dateien auflisten, Blättern durch alle Ergebnisse.</dd>
 </dl>
 </section>
 
@@ -332,9 +332,16 @@ mark.cur{outline:2px solid #fff}
 <li>Im Browser und als Programm für Windows und Linux, in zwei Ausführungen (Tauri: klein, mit Installation; Electron: portable)</li>
 <li>Dateitypen als Gruppen oder Freitext mit Mustern (z. B. rechnung*.pdf)</li>
 <li>Fortschritt, Abbrechen, Fehlerbericht ohne Suchbegriffe, Dateinamen oder Inhalte, Speicherschutz bei sehr vielen Dateien</li>
+<li>Neu in 1.4.0 / Web v9:
+<ul>
+<li>„Nur Dateien auflisten (Inhalt nicht lesen)“: reine Dateiliste, z. B. alle .txt-Dateien eines Laufwerks oder NAS; im Test 40.000 Dateien in unter einer Sekunde; Suchbegriffe gelten dann nur für Dateinamen</li>
+<li>Blättern durch alle Ergebnisse: Erste / Zurück / Weiter / Letzte, Seitenzahl eingeben, 50 bis 1.000 Einträge pro Seite; für Dateilisten, Suchtreffer und gefundene Ordner</li>
+<li>Sortierung nach Pfad, Zahlen in natürlicher Reihenfolge (Ordner2 vor Ordner10)</li>
+</ul></li>
 <li>Grenzen: 300.000 Dateien/Ordner je Einlesen (Programme), 50 MB je Textdatei</li>
 <li>Keine Anfragen an fremde Server; Systemschriften bzw. eigene Schriftdateien</li>
-<li>Stand: Web v8, Programme 1.3.0 <span class="tag open">offen</span> – ein Test der großen Suche unter Windows steht noch aus.</li>
+<li>Programme 1.4.0 als Release: Windows (Installer und portable), Linux (AppImage und .deb); „amd64“ / „x86_64“ bedeutet 64-Bit-PCs mit Intel- oder AMD-Prozessor</li>
+<li>Stand: Web v9, Programme 1.4.0 <span class="tag open">offen</span> – ein Test der großen Suche unter Windows steht noch aus.</li>
 </ul>
 </section>
 
@@ -358,7 +365,8 @@ mark.cur{outline:2px solid #fff}
 <li>Hell, dunkel oder nach Systemeinstellung; hoher Kontrast; Zoom 60–220 %; getrennte Schriften für Oberfläche und Lesetext (u. a. gut lesbare und legasthenie-freundliche Schriften, falls installiert); Schriftgröße, Zeilenabstand, Zeilenumbruch, verschiebbare Spaltenbreite, eigene Farben, Rahmenstärke und Ecken-Rundung</li>
 <li>Vollständig per Tastatur bedienbar (u. a. F3 / Strg+G nächster Treffer, Umschalt+F3 vorheriger, Strg+F ins Suchfeld), sichtbarer Fokus, Beschriftungen für Bildschirmleser</li>
 <li>Keine Verbindungen nach außen, keine Statistik, keine Cookies; lokal gespeichert werden nur Einstellungen, Sprache und die letzten Suchbegriffe, nie Dateiinhalte; Knopf „Lokal gespeicherte Daten löschen“</li>
-<li>Seitenbeschreibung und Software-Angaben (Schema.org) für Suchmaschinen; der Über-Text steht fest im HTML</li>
+<li>Auffindbarkeit: Der Über-Text steht fest im HTML und ist damit für Suchmaschinen und die Browsersuche lesbar; dazu Seitenbeschreibung, Stichwörter, Vorschau-Angaben für geteilte Links, eine canonical-Adresse und eine Software-Beschreibung nach Schema.org. Die Seite steht in der Sitemap und ist in der Google Search Console erfasst.</li>
+<li>Der Knopf „Herunterladen“ lädt nur die eigene Seite.</li>
 <li>Technik: eine einzelne HTML-Datei mit HTML, CSS und JavaScript, ohne Frameworks, Bibliotheken oder Build-Schritt; läuft in allen aktuellen Browsern (Firefox, Chrome, Edge, Safari)</li>
 <li>Quellcode unter <a href="https://github.com/schelter87/Textsuche">github.com/schelter87/Textsuche</a>, MIT-Lizenz, © 2026 schelter87</li>
 <li>Abgrenzung: bewusst nur für .txt-Dateien (kein PDF, kein Word). Ganze Ordner, Laufwerke und weitere Dateitypen durchsucht die <a href="https://schelter87.github.io/Dokumentensuche/info/">Dokumentensuche</a> (Abschnitt 6).</li>
@@ -383,7 +391,7 @@ mark.cur{outline:2px solid #fff}
 <li>Bilder als WebP (rund 67 KB statt 730 KB) mit JPG als Ersatz, Breite und Höhe angegeben</li>
 <li>Dekorativer Prompt „C:\&gt;_“ für Bildschirmleser ausgeblendet</li>
 <li>Fußzeile mit Hinweis „Das Schreibtisch-Bild ist KI-generiert.“</li>
-<li>Seite „Über“ (/ueber/) mit diesem Projektbericht in drei Fassungen, durchsuchbar; ihre Navigation enthält einen Link zur Startseite, die Sprachwahl und die Liste aller Projekte (Epochalypse, Zeitrechner, Dokumentensuche, Textsuche, repo2social)</li>
+<li>Seite „Über“ (/ueber/) mit diesem Projektbericht in drei Fassungen (Stand 06.12.2026, mit Suche und Inhaltsverzeichnis); ihre Navigation enthält einen Link zur Startseite, die Sprachwahl und die Liste aller Projekte (Epochalypse, Zeitrechner, Dokumentensuche, Textsuche, repo2social)</li>
 <li>robots.txt mit den Sitemaps aller Projekte, Sitemap mit 10 Seiten</li>
 </ul>
 </section>
@@ -397,7 +405,7 @@ mark.cur{outline:2px solid #fff}
 <tr><td>Zeitrechner</td><td>keine</td><td>keine</td><td>Lizenzen, Datenquelle</td></tr>
 <tr><td>Epochalypse</td><td>keine, nur Systemschriften</td><td>keine (CSP verhindert sie; seit Version 5 Zeichen für Zeichen gleich)</td><td>Lizenzen, Datenquelle</td></tr>
 <tr><td>Dokumentensuche</td><td>keine</td><td>keine</td><td>–</td></tr>
-<tr><td>Textsuche</td><td>keine</td><td>keine</td><td>GitHub, Startseite</td></tr>
+<tr><td>Textsuche</td><td>keine</td><td>nur eigene Seite (Knopf „Herunterladen“)</td><td>GitHub, Startseite</td></tr>
 <tr><td>repo2social</td><td>–</td><td>läuft lokal, kein Tracking</td><td>–</td></tr>
 </tbody></table></div>
 <p>Externe Adressen erscheinen nur als normale Links, die erst beim Anklicken etwas öffnen. Einstellungen und eigene Einträge bleiben im Browser bzw. Programm auf dem eigenen Gerät.</p>
@@ -497,8 +505,8 @@ mark.cur{outline:2px solid #fff}
 <li>Zeitrechner Web v28 und Windows-Programm 1.5.0</li>
 <li>Projektbericht als Seite schelter87.github.io/ueber/ (Deutsch, Einfache Sprache, Englisch)</li>
 <li>Epochalypse Version 8 mit Stil „Videotext“ (vorher als „Teletext-Stil“ vorgemerkt) und Schnellschalter „Hell / Dunkel“</li>
-<li>Dokumentensuche Web v8 und Programme 1.3.0</li>
-<li>Textsuche Version 1.0 mit vollständiger Über-Seite (Deutsch, Englisch)</li>
+<li>Dokumentensuche Web v9 und Programme 1.4.0</li>
+<li>Textsuche Version 1.0 mit Über-Seite (Deutsch, Englisch), Download und Angaben für Suchmaschinen</li>
 <li>repo2social 0.5.0</li>
 <li>Startseite, Sitemaps, robots.txt, Search Console</li>
 <li>Alle Ideen der ursprünglichen Ideenliste umgesetzt (eine gestrichen)</li>
@@ -558,7 +566,7 @@ mark.cur{outline:2px solid #fff}
 <ul>
 <li><strong>Epochalypse:</strong> countdown to the Year 2038 problem with a world clock (about 32,000 places), place search, six Epochalypse colour schemes, the “Videotext” display style and the “Light / Dark” quick switch (version 8)</li>
 <li><strong>Time Converter (Zeitrechner):</strong> converter for time units, working hours and social-insurance days, with calculator, calendar and log export; website (web v28) and Windows program (1.5.0)</li>
-<li><strong>Document Search (Dokumentensuche):</strong> full-text search for files and folders, in the browser and as a program for Windows and Linux (web v8, programs 1.3.0)</li>
+<li><strong>Document Search (Dokumentensuche):</strong> full-text search for files and folders, in the browser and as a program for Windows and Linux (web v9, programs 1.4.0)</li>
 <li><strong>Text Search (Textsuche):</strong> local tool for reading and searching .txt files with several coloured search terms at once (version 1.0)</li>
 <li><strong>repo2social:</strong> tool to prepare projects for many platforms at once (version 0.5.0)</li>
 <li><strong>Home page</strong> listing all projects</li>
@@ -581,7 +589,7 @@ mark.cur{outline:2px solid #fff}
 <tr><td>Home page</td><td><a href="https://schelter87.github.io/">schelter87.github.io/</a></td><td>finished</td></tr>
 <tr><td>Epochalypse</td><td><a href="https://schelter87.github.io/Epochalypse/">schelter87.github.io/Epochalypse/</a></td><td>version 8</td></tr>
 <tr><td>Time Converter</td><td><a href="https://schelter87.github.io/Zeitrechner/">schelter87.github.io/Zeitrechner/</a></td><td>web v28, program 1.5.0</td></tr>
-<tr><td>Document Search</td><td><a href="https://schelter87.github.io/Dokumentensuche/">schelter87.github.io/Dokumentensuche/</a></td><td>web v8, programs 1.3.0</td></tr>
+<tr><td>Document Search</td><td><a href="https://schelter87.github.io/Dokumentensuche/">schelter87.github.io/Dokumentensuche/</a></td><td>web v9, programs 1.4.0</td></tr>
 <tr><td>Text Search</td><td><a href="https://schelter87.github.io/Textsuche/">schelter87.github.io/Textsuche/</a></td><td>version 1.0</td></tr>
 <tr><td>repo2social</td><td><a href="https://schelter87.github.io/repo2social/">schelter87.github.io/repo2social/</a></td><td>0.5.0</td></tr>
 </tbody></table></div>
@@ -597,7 +605,7 @@ mark.cur{outline:2px solid #fff}
 <dt>3 Dec</dt><dd>Time Converter web v17 to v23: “About” page, feedback button, Windows program 1.4.0, project birthdays in the calendar. Sitemaps for the projects.</dd>
 <dt>4 Dec</dt><dd>Home page without Google Fonts, with robots.txt and sitemap. Document Search web v8 and programs 1.3.0. repo2social finished.</dd>
 <dt>5 Dec</dt><dd>Time Converter web v24 to v28: display settings, calendar page, printing on one A4 page; Windows program 1.5.0 released. Epochalypse version 5: display settings with six colour schemes for Epochalypse. Epochalypse version 6: new “Videotext” display style (commit 3c61604). Epochalypse version 7: clear highlights in the Videotext style (commit ba0803d). Home page: Epochalypse now listed first; project report published as the page /ueber/.</dd>
-<dt>6 Dec</dt><dd>Epochalypse version 8: “Light / Dark” quick switch and higher-contrast borders on the switches (commit ae5a40a). New project Text Search, linked on the home page and the About page.</dd>
+<dt>6 Dec</dt><dd>Epochalypse version 8: “Light / Dark” quick switch and higher-contrast borders on the switches (commit ae5a40a). New project Text Search, linked on the home page and the About page; Text Search version 1.0 with its About page. Document Search web v9 and programs 1.4.0: list files only, paging through all results.</dd>
 </dl>
 </section>
 
@@ -711,9 +719,16 @@ mark.cur{outline:2px solid #fff}
 <li>In the browser and as a program for Windows and Linux, in two editions (Tauri: small, with installer; Electron: portable)</li>
 <li>File types as groups or free text with patterns (e.g. rechnung*.pdf)</li>
 <li>Progress, cancel, error report without search terms, file names or contents, memory protection for very large numbers of files</li>
+<li>New in 1.4.0 / web v9:
+<ul>
+<li>“List files only (don’t read content)”: a plain file list, e.g. all .txt files on a drive or NAS; in testing 40,000 files in under one second; search terms then apply to file names only</li>
+<li>Paging through all results: First / Previous / Next / Last, enter a page number, 50 to 1,000 entries per page; for file lists, search hits and found folders</li>
+<li>Sorted by path, numbers in natural order (folder2 before folder10)</li>
+</ul></li>
 <li>Limits: 300,000 files/folders per scan (programs), 50 MB per text file</li>
 <li>No requests to third-party servers; system fonts or bundled font files</li>
-<li>Status: web v8, programs 1.3.0 <span class="tag open">open</span> – a test of the large search on Windows is still pending.</li>
+<li>Programs 1.4.0 as a release: Windows (installer and portable), Linux (AppImage and .deb); “amd64” / “x86_64” means 64-bit PCs with Intel or AMD processors</li>
+<li>Status: web v9, programs 1.4.0 <span class="tag open">open</span> – a test of the large search on Windows is still pending.</li>
 </ul>
 </section>
 
@@ -737,7 +752,8 @@ mark.cur{outline:2px solid #fff}
 <li>Light, dark or following the system setting; high contrast; zoom 60–220 %; separate fonts for interface and reading text (including highly legible and dyslexia-friendly fonts, if installed); font size, line spacing, line wrapping, adjustable column width, custom colours, border width and corner rounding</li>
 <li>Fully keyboard operable (e.g. F3 / Ctrl+G next hit, Shift+F3 previous, Ctrl+F to the search field), visible focus, labels for screen readers</li>
 <li>No outside connections, no statistics, no cookies; only settings, language and the last search terms are stored locally, never file contents; “Delete locally stored data” button</li>
-<li>Page description and software details (Schema.org) for search engines; the About text is part of the HTML</li>
+<li>Findability: the About text is part of the HTML, so search engines and the browser’s find function can read it; plus page description, keywords, preview data for shared links, a canonical address and a Schema.org software description. The page is in the sitemap and registered in Google Search Console.</li>
+<li>The “Download” button only loads the page itself.</li>
 <li>Technology: a single HTML file with HTML, CSS and JavaScript, no frameworks, libraries or build step; runs in all current browsers (Firefox, Chrome, Edge, Safari)</li>
 <li>Source code at <a href="https://github.com/schelter87/Textsuche">github.com/schelter87/Textsuche</a>, MIT licence, © 2026 schelter87</li>
 <li>Scope: deliberately limited to .txt files (no PDF, no Word). Whole folders, drives and other file types are searched by <a href="https://schelter87.github.io/Dokumentensuche/info/">Document Search</a> (section 6).</li>
@@ -762,7 +778,7 @@ mark.cur{outline:2px solid #fff}
 <li>Images as WebP (about 67 KB instead of 730 KB) with JPG fallback, width and height specified</li>
 <li>Decorative prompt “C:\&gt;_” hidden from screen readers</li>
 <li>Footer with the note “The desk image is AI-generated.”</li>
-<li>“About” page (/ueber/) with this project report in three versions, searchable; its navigation contains a link to the home page, the language choice and the list of all projects (Epochalypse, Time Converter, Document Search, Text Search, repo2social)</li>
+<li>“About” page (/ueber/) with this project report in three versions (as of 6 Dec 2026, with search and table of contents); its navigation contains a link to the home page, the language choice and the list of all projects (Epochalypse, Time Converter, Document Search, Text Search, repo2social)</li>
 <li>robots.txt with the sitemaps of all projects, sitemap with 10 pages</li>
 </ul>
 </section>
@@ -776,7 +792,7 @@ mark.cur{outline:2px solid #fff}
 <tr><td>Time Converter</td><td>none</td><td>none</td><td>licences, data source</td></tr>
 <tr><td>Epochalypse</td><td>none, system fonts only</td><td>none (blocked by CSP; unchanged character for character since version 5)</td><td>licences, data source</td></tr>
 <tr><td>Document Search</td><td>none</td><td>none</td><td>–</td></tr>
-<tr><td>Text Search</td><td>none</td><td>none</td><td>GitHub, home page</td></tr>
+<tr><td>Text Search</td><td>none</td><td>own page only (“Download” button)</td><td>GitHub, home page</td></tr>
 <tr><td>repo2social</td><td>–</td><td>runs locally, no tracking</td><td>–</td></tr>
 </tbody></table></div>
 <p>External addresses only appear as normal links that open something when clicked. Settings and own entries stay in the browser or program on your own device.</p>
@@ -876,8 +892,8 @@ mark.cur{outline:2px solid #fff}
 <li>Time Converter web v28 and Windows program 1.5.0</li>
 <li>Project report as the page schelter87.github.io/ueber/ (German, Easy German, English)</li>
 <li>Epochalypse version 8 with the “Videotext” style (previously planned as “teletext style”) and the “Light / Dark” quick switch</li>
-<li>Document Search web v8 and programs 1.3.0</li>
-<li>Text Search version 1.0 with a complete About page (German, English)</li>
+<li>Document Search web v9 and programs 1.4.0</li>
+<li>Text Search version 1.0 with an About page (German, English), download and search-engine data</li>
 <li>repo2social 0.5.0</li>
 <li>Home page, sitemaps, robots.txt, Search Console</li>
 <li>All ideas from the original idea list implemented (one dropped)</li>
@@ -962,7 +978,7 @@ mark.cur{outline:2px solid #fff}
 <tr><td>Startseite</td><td><a href="https://schelter87.github.io/">schelter87.github.io/</a></td><td>fertig</td></tr>
 <tr><td>Epochalypse</td><td><a href="https://schelter87.github.io/Epochalypse/">schelter87.github.io/Epochalypse/</a></td><td>Version 8</td></tr>
 <tr><td>Zeitrechner</td><td><a href="https://schelter87.github.io/Zeitrechner/">schelter87.github.io/Zeitrechner/</a></td><td>Version 28, Windows-Programm 1.5.0</td></tr>
-<tr><td>Dokumentensuche</td><td><a href="https://schelter87.github.io/Dokumentensuche/">schelter87.github.io/Dokumentensuche/</a></td><td>Version 8, Programme 1.3.0</td></tr>
+<tr><td>Dokumentensuche</td><td><a href="https://schelter87.github.io/Dokumentensuche/">schelter87.github.io/Dokumentensuche/</a></td><td>Version 9, Programme 1.4.0</td></tr>
 <tr><td>Textsuche</td><td><a href="https://schelter87.github.io/Textsuche/">schelter87.github.io/Textsuche/</a></td><td>Version 1.0</td></tr>
 <tr><td>repo2social</td><td><a href="https://schelter87.github.io/repo2social/">schelter87.github.io/repo2social/</a></td><td>Version 0.5.0</td></tr>
 </tbody></table></div>
@@ -978,7 +994,7 @@ mark.cur{outline:2px solid #fff}
 <dt>03.12.</dt><dd>Der Zeitrechner hat jetzt eine Seite „Über“. Sie können jetzt auch eine Rückmeldung schicken.</dd>
 <dt>04.12.</dt><dd>Die Startseite ist fertig. Die neue Dokumentensuche ist fertig. repo2social ist fertig.</dd>
 <dt>05.12.</dt><dd>Beim Zeitrechner und bei Epochalypse können Sie jetzt Farben und Schrift einstellen. Ein neues Windows-Programm vom Zeitrechner ist fertig. Epochalypse kann jetzt aussehen wie Videotext im Fernseher. Auf der Startseite steht Epochalypse jetzt oben. Diesen Bericht gibt es jetzt als Seite „Über“.</dd>
-<dt>06.12.</dt><dd>Epochalypse hat jetzt die Knöpfe „Hell“ und „Dunkel“. Es gibt ein neues Projekt: die Textsuche.</dd>
+<dt>06.12.</dt><dd>Epochalypse hat jetzt die Knöpfe „Hell“ und „Dunkel“. Es gibt ein neues Projekt: die Textsuche. Die Dokumentensuche kann jetzt auch nur Dateien auflisten.</dd>
 </dl>
 </section>
 
@@ -1053,6 +1069,8 @@ mark.cur{outline:2px solid #fff}
 <li>Es geht im Browser. Es gibt auch ein Programm für Windows und für Linux.</li>
 <li>Sie können sagen, welche Dateien gesucht werden sollen. Zum Beispiel nur PDF-Dateien.</li>
 <li>Sie sehen, wie weit die Suche ist. Sie können die Suche abbrechen.</li>
+<li>Neu: Die Suche kann auch nur Dateien auflisten. Zum Beispiel alle .txt-Dateien auf einem Laufwerk. Das geht sehr schnell.</li>
+<li>Neu: Bei vielen Ergebnissen blättern Sie Seite für Seite. Sie können einstellen, wie viele Einträge auf einer Seite stehen.</li>
 <li>Die Suche schickt nichts ins Internet.</li>
 <li><span class="tag open">offen</span> Eine sehr große Suche muss noch unter Windows getestet werden.</li>
 </ul>

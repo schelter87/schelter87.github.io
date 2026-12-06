@@ -7,6 +7,7 @@ Startseite mit Links zu meinen Projekten: https://schelter87.github.io/
 - [Epochalypse](https://schelter87.github.io/Epochalypse/) – Countdown zum Jahr-2038-Problem mit Weltuhr
 - [Zeitrechner](https://schelter87.github.io/Zeitrechner/) – Zeiteinheiten, Arbeitszeit, Taschenrechner und Kalender
 - [Dokumentensuche](https://schelter87.github.io/Dokumentensuche/info/) – Volltext-Suche für Dateien und Ordner
+- [Textsuche](https://schelter87.github.io/Textsuche/) – .txt-Dateien lesen und nach mehreren Begriffen gleichzeitig durchsuchen
 - [repo2social](https://schelter87.github.io/repo2social/) – bereitet Projekte, Fotos und Videos für soziale Netzwerke auf
 - [Über](https://schelter87.github.io/ueber/) – durchsuchbarer Projektbericht auf Deutsch, Englisch und in Einfacher Sprache
 
@@ -25,6 +26,7 @@ Home page with links to my projects: https://schelter87.github.io/
 - [Epochalypse](https://schelter87.github.io/Epochalypse/) – countdown to the Year 2038 problem with a world clock
 - [Zeitrechner (Time Converter)](https://schelter87.github.io/Zeitrechner/) – time units, working hours, calculator and calendar
 - [Dokumentensuche (Document Search)](https://schelter87.github.io/Dokumentensuche/info/) – full-text search for files and folders
+- [Textsuche (Text Search)](https://schelter87.github.io/Textsuche/) – read .txt files and search for several terms at once
 - [repo2social](https://schelter87.github.io/repo2social/) – prepares projects, photos and videos for social media
 - [About (Über)](https://schelter87.github.io/ueber/) – searchable project report in German, English and Easy German
 

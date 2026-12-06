@@ -347,29 +347,43 @@ mark.cur{outline:2px solid #fff}
 
 <section id="de-textsuche">
 <h2><span class="n">6a</span>Textsuche</h2>
-<p>Lokales Werkzeug zum Lesen und Durchsuchen von .txt-Dateien. Eine einzige HTML-Datei, läuft komplett offline im Browser, ohne Installation und ohne Anmeldung; es wird nichts hochgeladen. Version 1.0.</p>
-<h3>6a.1 Funktionen</h3>
+<h3>6a.1 Was es ist</h3>
+<p>Kostenloses Open-Source-Werkzeug, um eine oder mehrere Textdateien (.txt) im Browser zu lesen und gleichzeitig nach mehreren Begriffen zu durchsuchen. Eine einzige HTML-Datei, läuft lokal und offline, ohne Installation, Anmeldung oder Upload. Version 1.0 (Dezember 2026), Oberfläche Deutsch und Englisch, MIT-Lizenz, © 2026 schelter87, kostenlos.</p>
 <ul>
-<li>Mehrere .txt-Dateien per Drag &amp; Drop oder Dateiauswahl laden, jede in einem eigenen Reiter; andere Dateitypen werden mit Hinweis übersprungen, doppelte erkannt</li>
-<li>Links der Lesebereich mit Zeilen-, Wort- und Größenangabe, rechts die Suche</li>
-<li>Mehrere Suchbegriffe gleichzeitig (pro Zeile oder mit Komma bzw. Semikolon getrennt, auch Wortgruppen), jeder in eigener Farbe</li>
-<li>Optionen: Groß-/Kleinschreibung, nur ganze Wörter, in allen oder nur in der aktuellen Datei</li>
-<li>Treffer-Navigation mit „Weiter“ / „Zurück“ über Dateigrenzen, Zähler wie „3 / 17“, farbige Chips je Begriff mit Anzahl</li>
-<li>Trefferliste nach Dateien mit Zeilennummer und Textausschnitt; als Text kopierbar</li>
-<li>Knopf „Herunterladen“ speichert das Werkzeug als eine Datei für die Offline-Nutzung; Druck gibt nur den markierten Text aus</li>
-<li>Deutsch und Englisch, jederzeit umschaltbar; Über-Seite direkt erreichbar über <a href="https://schelter87.github.io/Textsuche/#ueber">#ueber</a> bzw. <a href="https://schelter87.github.io/Textsuche/#about">#about</a></li>
-<li>Erkennt UTF-8, UTF-16 und ältere Windows-Kodierungen (ANSI / Windows-1252)</li>
+<li>Online: <a href="https://schelter87.github.io/Textsuche/">schelter87.github.io/Textsuche/</a></li>
+<li>Über / Hilfe: <a href="https://schelter87.github.io/Textsuche/#ueber">…/Textsuche/#ueber</a> (Englisch: <a href="https://schelter87.github.io/Textsuche/#about">#about</a>)</li>
+<li>Quellcode: <a href="https://github.com/schelter87/Textsuche">github.com/schelter87/Textsuche</a></li>
 </ul>
-<h3>6a.2 Darstellung, Barrierefreiheit und Datenschutz</h3>
+<h3>6a.2 Funktionen</h3>
 <ul>
-<li>Hell, dunkel oder nach Systemeinstellung; hoher Kontrast; Zoom 60–220 %; getrennte Schriften für Oberfläche und Lesetext (u. a. gut lesbare und legasthenie-freundliche Schriften, falls installiert); Schriftgröße, Zeilenabstand, Zeilenumbruch, verschiebbare Spaltenbreite, eigene Farben, Rahmenstärke und Ecken-Rundung</li>
-<li>Vollständig per Tastatur bedienbar (u. a. F3 / Strg+G nächster Treffer, Umschalt+F3 vorheriger, Strg+F ins Suchfeld), sichtbarer Fokus, Beschriftungen für Bildschirmleser</li>
-<li>Keine Verbindungen nach außen, keine Statistik, keine Cookies; lokal gespeichert werden nur Einstellungen, Sprache und die letzten Suchbegriffe, nie Dateiinhalte; Knopf „Lokal gespeicherte Daten löschen“</li>
-<li>Auffindbarkeit: Der Über-Text steht fest im HTML und ist damit für Suchmaschinen und die Browsersuche lesbar; dazu Seitenbeschreibung, Stichwörter, Vorschau-Angaben für geteilte Links, eine canonical-Adresse und eine Software-Beschreibung nach Schema.org. Die Seite steht in der Sitemap und ist in der Google Search Console erfasst.</li>
-<li>Der Knopf „Herunterladen“ lädt nur die eigene Seite.</li>
-<li>Technik: eine einzelne HTML-Datei mit HTML, CSS und JavaScript, ohne Frameworks, Bibliotheken oder Build-Schritt; läuft in allen aktuellen Browsern (Firefox, Chrome, Edge, Safari)</li>
-<li>Quellcode unter <a href="https://github.com/schelter87/Textsuche">github.com/schelter87/Textsuche</a>, MIT-Lizenz, © 2026 schelter87</li>
-<li>Abgrenzung: bewusst nur für .txt-Dateien (kein PDF, kein Word). Ganze Ordner, Laufwerke und weitere Dateitypen durchsucht die <a href="https://schelter87.github.io/Dokumentensuche/info/">Dokumentensuche</a> (Abschnitt 6).</li>
+<li>Mehrere .txt-Dateien per Drag &amp; Drop oder Dateiauswahl, jede in einem eigenen Reiter; andere Dateitypen werden mit Hinweis übersprungen, doppelte Dateien erkannt</li>
+<li>Zweispaltig: links Lesetext (mit Zeilen-, Wort- und Größenangabe), rechts Suche</li>
+<li>Mehrere Suchbegriffe gleichzeitig (eine Zeile je Begriff oder mit Komma), Wortgruppen erlaubt, jeder Begriff in eigener Farbe; Groß-/Kleinschreibung, ganze Wörter, alle Dateien oder nur die aktuelle</li>
+<li>Treffer-Navigation auch über Dateigrenzen mit Zähler (z. B. 3 / 17); farbige Begriff-Chips mit Trefferzahl springen zum nächsten Treffer dieses Begriffs</li>
+<li>Trefferliste je Datei mit Zeilennummer und Ausschnitt, Kopieren in die Zwischenablage; Druckansicht mit dem markierten Text</li>
+<li>Erkennt UTF-8, UTF-16 und ältere Windows-Kodierungen (ANSI / Windows-1252)</li>
+<li>Knopf „Herunterladen“ speichert das Werkzeug als eine Datei für die Offline-Nutzung</li>
+</ul>
+<h3>6a.3 Darstellung und Barrierefreiheit</h3>
+<ul>
+<li>Hell, Dunkel oder System, mit Schnellumschalter; hoher Kontrast; Zoom 60–220 %</li>
+<li>Getrennte Schriften für Oberfläche und Lesetext (gut lesbare und legasthenie-freundliche Schriften, falls installiert); Schriftgröße, Zeilenabstand, Zeilenumbruch</li>
+<li>Eigene Farben für Akzent, Schrift, Hintergrund, Flächen, Rahmen und aktuellen Treffer; Rahmenstärke und Ecken-Rundung; verschiebbare Trennlinie zwischen Lese- und Suchspalte</li>
+<li>Vollständig per Tastatur bedienbar, mit sichtbarem Fokus und Beschriftungen für Bildschirmleser</li>
+<li>Tastenkürzel: F3 oder Strg+G nächster Treffer, Umschalt+F3 vorheriger Treffer, Strg+F ins Suchfeld, Strg+Enter im Suchfeld nächster Treffer, Entf auf einem Reiter schließt die Datei</li>
+</ul>
+<h3>6a.4 Datenschutz</h3>
+<p>Dateien werden nur im eigenen Browser gelesen und verlassen das Gerät nicht, auch nicht in der Online-Version. Keine externen Schriften, Skripte oder Bilder, kein Tracking, keine Statistik, keine Werbung, keine Cookies. Lokal gespeichert werden nur Einstellungen, Sprache und die letzten Suchbegriffe, nie Dateiinhalte; ein Knopf auf der Über-Seite löscht alles. Der Download-Knopf lädt nur die eigene Seite.</p>
+<h3>6a.5 Über-Seite und Auffindbarkeit</h3>
+<p>Vollständige Über-Seite auf Deutsch und Englisch (Funktionen, Barrierefreiheit, Tastenkürzel, Datenschutz, Dateien, häufige Fragen, Technik, Lizenz), fest im HTML und damit für Suchmaschinen und die Browsersuche lesbar; direkt über #ueber bzw. #about. Dazu Seitenbeschreibung, Stichwörter, Vorschaubild, canonical-Adresse und Schema.org-Daten. Eigene Sitemap, eingetragen in der robots.txt der Startseite; zusätzlich in der Sitemap der Startseite; in der Google Search Console wie die anderen Projekte erfasst.</p>
+<h3>6a.6 Gestaltung</h3>
+<p>Eigenes Icon: weißes Dokument mit Textzeilen und Lupe auf blauem, abgerundetem Quadrat; verwendet als Logo, Favicon, Symbol für den Handy-Startbildschirm und Vorschaubild beim Teilen von Links.</p>
+<h3>6a.7 Technik und Abgrenzung</h3>
+<ul>
+<li>Eine einzelne HTML-Datei mit HTML, CSS und JavaScript, ohne Frameworks, Bibliotheken oder Build-Schritt, bereitgestellt über GitHub Pages; läuft in aktuellen Browsern (Firefox, Chrome, Edge, Safari) auf Windows, macOS, Linux, Android und iOS</li>
+<li>Bewusst nur für .txt-Dateien (kein PDF, kein Word)</li>
+<li>Sehr viele oder sehr große Dateien können die Suche verlangsamen; je Datei zeigt die Trefferliste bis zu 300 Fundstellen, weitere über „Weiter“</li>
+<li>Ganze Ordner, Laufwerke und weitere Dateitypen durchsucht die <a href="https://schelter87.github.io/Dokumentensuche/info/">Dokumentensuche</a> (Abschnitt 6)</li>
 </ul>
 </section>
 
@@ -734,29 +748,43 @@ mark.cur{outline:2px solid #fff}
 
 <section id="en-textsuche">
 <h2><span class="n">6a</span>Text Search (Textsuche)</h2>
-<p>Local tool for reading and searching .txt files. A single HTML file that runs completely offline in the browser, with no installation and no sign-in; nothing is uploaded. Version 1.0.</p>
-<h3>6a.1 Features</h3>
+<h3>6a.1 What it is</h3>
+<p>Free open-source tool for reading one or more text files (.txt) in the browser and searching them for several terms at once. A single HTML file that runs locally and offline, with no installation, sign-in or upload. Version 1.0 (December 2026), interface in German and English, MIT licence, © 2026 schelter87, free of charge.</p>
 <ul>
-<li>Load several .txt files by drag and drop or file picker, each in its own tab; other file types are skipped with a notice, duplicates are detected</li>
-<li>Reading area on the left with line, word and size information, search on the right</li>
-<li>Several search terms at once (one per line or separated by comma or semicolon, phrases allowed), each in its own colour</li>
-<li>Options: match case, whole words only, all files or only the current one</li>
-<li>Hit navigation with “Next” / “Previous” across files, counter such as “3 / 17”, coloured chips per term with counts</li>
-<li>Hit list grouped by file with line number and excerpt; can be copied as text</li>
-<li>“Download” button saves the tool as one file for offline use; printing outputs only the highlighted text</li>
-<li>German and English, switchable at any time; About page directly via <a href="https://schelter87.github.io/Textsuche/#about">#about</a> or <a href="https://schelter87.github.io/Textsuche/#ueber">#ueber</a></li>
-<li>Detects UTF-8, UTF-16 and older Windows encodings (ANSI / Windows-1252)</li>
+<li>Online: <a href="https://schelter87.github.io/Textsuche/">schelter87.github.io/Textsuche/</a></li>
+<li>About / help: <a href="https://schelter87.github.io/Textsuche/#about">…/Textsuche/#about</a> (German: <a href="https://schelter87.github.io/Textsuche/#ueber">#ueber</a>)</li>
+<li>Source code: <a href="https://github.com/schelter87/Textsuche">github.com/schelter87/Textsuche</a></li>
 </ul>
-<h3>6a.2 Display, accessibility and privacy</h3>
+<h3>6a.2 Features</h3>
 <ul>
-<li>Light, dark or following the system setting; high contrast; zoom 60–220 %; separate fonts for interface and reading text (including highly legible and dyslexia-friendly fonts, if installed); font size, line spacing, line wrapping, adjustable column width, custom colours, border width and corner rounding</li>
-<li>Fully keyboard operable (e.g. F3 / Ctrl+G next hit, Shift+F3 previous, Ctrl+F to the search field), visible focus, labels for screen readers</li>
-<li>No outside connections, no statistics, no cookies; only settings, language and the last search terms are stored locally, never file contents; “Delete locally stored data” button</li>
-<li>Findability: the About text is part of the HTML, so search engines and the browser’s find function can read it; plus page description, keywords, preview data for shared links, a canonical address and a Schema.org software description. The page is in the sitemap and registered in Google Search Console.</li>
-<li>The “Download” button only loads the page itself.</li>
-<li>Technology: a single HTML file with HTML, CSS and JavaScript, no frameworks, libraries or build step; runs in all current browsers (Firefox, Chrome, Edge, Safari)</li>
-<li>Source code at <a href="https://github.com/schelter87/Textsuche">github.com/schelter87/Textsuche</a>, MIT licence, © 2026 schelter87</li>
-<li>Scope: deliberately limited to .txt files (no PDF, no Word). Whole folders, drives and other file types are searched by <a href="https://schelter87.github.io/Dokumentensuche/info/">Document Search</a> (section 6).</li>
+<li>Several .txt files by drag and drop or file picker, each in its own tab; other file types are skipped with a notice, duplicates are detected</li>
+<li>Two columns: reading text on the left (with line, word and size information), search on the right</li>
+<li>Several search terms at once (one per line or separated by commas), phrases allowed, each term in its own colour; match case, whole words, all files or only the current one</li>
+<li>Hit navigation across files with a counter (e.g. 3 / 17); coloured term chips with hit counts jump to the next hit of that term</li>
+<li>Hit list per file with line number and excerpt, copy to clipboard; print view with the highlighted text</li>
+<li>Detects UTF-8, UTF-16 and older Windows encodings (ANSI / Windows-1252)</li>
+<li>“Download” button saves the tool as one file for offline use</li>
+</ul>
+<h3>6a.3 Display and accessibility</h3>
+<ul>
+<li>Light, dark or system, with a quick switch; high contrast; zoom 60–220 %</li>
+<li>Separate fonts for interface and reading text (highly legible and dyslexia-friendly fonts, if installed); font size, line spacing, line wrapping</li>
+<li>Custom colours for accent, text, background, surfaces, borders and current hit; border width and corner rounding; movable divider between reading and search column</li>
+<li>Fully keyboard operable, with visible focus and labels for screen readers</li>
+<li>Shortcuts: F3 or Ctrl+G next hit, Shift+F3 previous hit, Ctrl+F to the search field, Ctrl+Enter in the search field next hit, Delete on a tab closes the file</li>
+</ul>
+<h3>6a.4 Privacy</h3>
+<p>Files are read only in your own browser and never leave the device, not even in the online version. No external fonts, scripts or images, no tracking, no statistics, no ads, no cookies. Only settings, language and the last search terms are stored locally, never file contents; a button on the About page deletes everything. The download button only loads the page itself.</p>
+<h3>6a.5 About page and findability</h3>
+<p>Complete About page in German and English (features, accessibility, shortcuts, privacy, files, FAQ, technology, licence), part of the HTML and therefore readable by search engines and the browser’s find function; directly via #about or #ueber. Plus page description, keywords, preview image, canonical address and Schema.org data. Own sitemap, listed in the home page’s robots.txt; also in the home page’s sitemap; registered in Google Search Console like the other projects.</p>
+<h3>6a.6 Design</h3>
+<p>Own icon: white document with text lines and a magnifying glass on a blue rounded square; used as logo, favicon, phone home-screen icon and preview image when links are shared.</p>
+<h3>6a.7 Technology and scope</h3>
+<ul>
+<li>A single HTML file with HTML, CSS and JavaScript, no frameworks, libraries or build step, served via GitHub Pages; runs in current browsers (Firefox, Chrome, Edge, Safari) on Windows, macOS, Linux, Android and iOS</li>
+<li>Deliberately limited to .txt files (no PDF, no Word)</li>
+<li>Very many or very large files can slow the search down; the hit list shows up to 300 hits per file, further ones via “Next”</li>
+<li>Whole folders, drives and other file types are searched by <a href="https://schelter87.github.io/Dokumentensuche/info/">Document Search</a> (section 6)</li>
 </ul>
 </section>
 
@@ -1086,7 +1114,10 @@ mark.cur{outline:2px solid #fff}
 <li>Sie können die Seite hell oder dunkel machen. Sie können die Schrift größer machen.</li>
 <li>Alles geht auch mit der Tastatur.</li>
 <li>Es ist nur eine einzige Datei. Sie läuft in Ihrem Browser. Es geht auch ohne Internet.</li>
+<li>Es geht am Computer, am Handy und am Tablet.</li>
 <li>Ihre Dateien bleiben auf Ihrem Computer. Es wird nichts verschickt.</li>
+<li>Die Textsuche kostet nichts.</li>
+<li>Die Textsuche hat ein eigenes Bild: ein weißes Blatt mit einer Lupe auf blauem Grund.</li>
 <li>Die Textsuche geht nur mit .txt-Dateien. PDF und Word gehen nicht. Ganze Ordner durchsuchen Sie mit der Dokumentensuche.</li>
 </ul>
 </section>

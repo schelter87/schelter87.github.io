@@ -8,6 +8,7 @@ Startseite mit Links zu meinen Projekten: https://schelter87.github.io/
 - [Zeitrechner](https://schelter87.github.io/Zeitrechner/) – Zeiteinheiten, Arbeitszeit, Taschenrechner und Kalender
 - [Dokumentensuche](https://schelter87.github.io/Dokumentensuche/info/) – Volltext-Suche für Dateien und Ordner
 - [Textsuche](https://schelter87.github.io/Textsuche/) – .txt-Dateien lesen und nach mehreren Begriffen gleichzeitig durchsuchen
+- [Umbenenner](https://schelter87.github.io/DE-Umbenenner-EN-Title-Changer/) – viele Dateien auf einmal umbenennen, mit Jahr, Nummer oder eigenem Titel und Vorschau
 - [repo2social](https://schelter87.github.io/repo2social/) – bereitet Projekte, Fotos und Videos für soziale Netzwerke auf
 - [Über](https://schelter87.github.io/ueber/) – durchsuchbarer Projektbericht auf Deutsch, Englisch und in Einfacher Sprache
 
@@ -27,6 +28,7 @@ Home page with links to my projects: https://schelter87.github.io/
 - [Zeitrechner (Time Converter)](https://schelter87.github.io/Zeitrechner/) – time units, working hours, calculator and calendar
 - [Dokumentensuche (Document Search)](https://schelter87.github.io/Dokumentensuche/info/) – full-text search for files and folders
 - [Textsuche (Text Search)](https://schelter87.github.io/Textsuche/) – read .txt files and search for several terms at once
+- [Umbenenner (Title Changer)](https://schelter87.github.io/DE-Umbenenner-EN-Title-Changer/?lang=en) – rename many files at once with a year, number or your own title, with preview
 - [repo2social](https://schelter87.github.io/repo2social/) – prepares projects, photos and videos for social media
 - [About (Über)](https://schelter87.github.io/ueber/) – searchable project report in German, English and Easy German
 

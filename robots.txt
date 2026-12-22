@@ -10,3 +10,4 @@ Sitemap: https://schelter87.github.io/repo2social/sitemap.xml
 Sitemap: https://schelter87.github.io/Dokumentensuche/sitemap.xml
 Sitemap: https://schelter87.github.io/Textsuche/sitemap.xml
 Sitemap: https://schelter87.github.io/DE-Umbenenner-EN-Title-Changer/sitemap.xml
+Sitemap: https://schelter87.github.io/THEA1200-WIFI-Guide/sitemap.xml

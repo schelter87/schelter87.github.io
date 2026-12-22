@@ -10,7 +10,7 @@ Startseite mit Links zu meinen Projekten: https://schelter87.github.io/
 - [Textsuche](https://schelter87.github.io/Textsuche/) – .txt-Dateien lesen und nach mehreren Begriffen gleichzeitig durchsuchen
 - [Umbenenner](https://schelter87.github.io/DE-Umbenenner-EN-Title-Changer/) – viele Dateien auf einmal umbenennen, mit Jahr, Nummer oder eigenem Titel und Vorschau
 - [repo2social](https://schelter87.github.io/repo2social/) – bereitet Projekte, Fotos und Videos für soziale Netzwerke auf
-- [THEA1200 per WLAN](https://github.com/schelter87/THEA1200-WIFI-Guide) – Anleitung: THEA1200 mit einem ESP32-S3 und MiamiDX per WLAN ins Internet bringen
+- [THEA1200 per WLAN](https://schelter87.github.io/THEA1200-WIFI-Guide/) – Anleitung: THEA1200 mit einem ESP32-S3 und MiamiDX per WLAN ins Internet bringen
 - [Über](https://schelter87.github.io/ueber/) – durchsuchbarer Projektbericht auf Deutsch, Englisch und in Einfacher Sprache
 
 Die Seite läuft über GitHub Pages. `sitemap.xml` und `robots.txt` sind für Suchmaschinen da; die `robots.txt` verweist zusätzlich auf die Sitemaps aller Projekte.
@@ -31,7 +31,7 @@ Home page with links to my projects: https://schelter87.github.io/
 - [Textsuche (Text Search)](https://schelter87.github.io/Textsuche/) – read .txt files and search for several terms at once
 - [Umbenenner (Title Changer)](https://schelter87.github.io/DE-Umbenenner-EN-Title-Changer/?lang=en) – rename many files at once with a year, number or your own title, with preview
 - [repo2social](https://schelter87.github.io/repo2social/) – prepares projects, photos and videos for social media
-- [THEA1200 Wi-Fi Guide](https://github.com/schelter87/THEA1200-WIFI-Guide/blob/main/README.en.md) – guide: connecting the THEA1200 to the internet via Wi-Fi with an ESP32-S3 and MiamiDX
+- [THEA1200 Wi-Fi Guide](https://schelter87.github.io/THEA1200-WIFI-Guide/?lang=en) – guide: connecting the THEA1200 to the internet via Wi-Fi with an ESP32-S3 and MiamiDX
 - [About (Über)](https://schelter87.github.io/ueber/) – searchable project report in German, English and Easy German
 
 The site runs on GitHub Pages. `sitemap.xml` and `robots.txt` are there for search engines; `robots.txt` also points to the sitemaps of all projects.
